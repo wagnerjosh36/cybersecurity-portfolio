@@ -1,0 +1,15 @@
+*.csv
+*.json
+*.pcap
+*.pcapng
+*.evtx
+*.raw
+*.dd
+*.E01
+*.log
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
